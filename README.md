@@ -136,6 +136,5 @@ rag-document-qa-pipeline/
 ## 👩‍💻 Author
 
 **Nagula Likith Raj**
-- 🔗 [LinkedIn](https://www.linkedin.com/in/sravya-kirthana-9890511a6/)
-- 📧 sravyakirthana@gmail.com
-- 🌐 [Portfolio](https://sravyakirthana.github.io)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/likith-raj-b53794301/)
+- 📧 nlikithraj9908@gmail.com
